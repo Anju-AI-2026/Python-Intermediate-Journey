@@ -1,41 +1,68 @@
-# Lambda Functions in Python
+# 06. Lambda Functions in Python
 
-This folder contains Python programs demonstrating the use of **lambda functions** and how they can be used to write short, anonymous functions.
+## Introduction
 
-## 📌 About
+Lambda functions are small anonymous functions in Python. They allow us to write short functions in a single expression without using the `def` keyword.
 
-Lambda functions are small functions defined using the `lambda` keyword. Unlike regular functions, they can contain only a single expression and do not require a function name.
+This folder contains practical exercises to understand lambda functions, conditional expressions, string operations, list operations, and their combination with built-in Python functions.
 
-## 📂 Programs
+## Programs Included
 
-| File | Description |
-|---|---|
-| `01_lambda_basics.py` | Introduces lambda functions and demonstrates how to create and use simple anonymous functions. |
-| `02_lambda_conditions.py` | Demonstrates how conditional expressions can be used inside lambda functions. |
+### 01. Lambda Basics
+**File:** `01_lambda_basics.py`
 
-## 🧠 Concepts Covered
+- Square of a number
+- Multiplication of two numbers
+- Subtraction and division
+- Double a number
 
-- Lambda function syntax
-- Anonymous functions
-- Function arguments and return values
-- Conditional expressions
-- Using lambda for short operations
+### 02. Lambda Conditions
+**File:** `02_lambda_conditions.py`
 
-## ▶️ How to Run
+- Check even numbers
+- Identify positive, negative, or zero
+- Categorize people based on age
+- Calculate discounts
+- Find the larger number
 
-Make sure Python is installed on your system.
+### 03. Lambda with Strings
+**File:** `03_lambda_with_strings.py`
 
-Run individual programs from the repository root:
+- Convert strings to uppercase and lowercase
+- Find string length
+- Reverse a string
+- Check starting characters
 
-```bash
-python 06_Lambda/01_lambda_basics.py
-python 06_Lambda/02_lambda_conditions.py
-```
+### 04. Lambda String Conditions
+**File:** `04_lambda_string_conditions.py`
 
-## 🎯 Learning Objective
+- Check whether a string contains a word
+- Remove extra spaces
+- Count words
+- Find the first character
+- Check palindrome strings
 
-The purpose of this collection is to understand lambda function syntax and learn when short anonymous functions can be useful in Python.
+### 05. Lambda with Lists
+**File:** `05_lambda_with_lists.py`
 
----
+- Calculate squares of list elements
+- Double numbers
+- Add values to list elements
+- Convert names to uppercase
+- Find the length of words
 
-**Part of the Python Intermediate Journey repository.**
+### 06. Lambda with Conditions
+**File:** `06_lambda_with_conditions.py`
+
+- Filter even numbers
+- Find numbers greater than a value
+- Filter names by starting character
+- Filter words by length
+- Filter positive numbers
+
+## Important Concepts
+
+### 1. Lambda Syntax
+
+```python
+lambda arguments: expression
