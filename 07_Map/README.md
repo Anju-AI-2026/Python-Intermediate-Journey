@@ -1,44 +1,34 @@
-# Map Function in Python
+# 07 - Python map()
 
-This folder contains Python programs demonstrating the use of the built-in `map()` function to apply operations to elements in an iterable.
+This folder contains practical exercises to understand and apply Python's built-in `map()` function.
 
-## 📌 About
+## Programs
 
-The `map()` function applies a given function to every item in an iterable, such as a list or tuple, and returns a map iterator containing the results.
-
-It is useful for transforming collections of data without writing explicit loops.
-
-## 📂 Programs
-
-| File | Description |
+| File | Topics Covered |
 |---|---|
-| `01_map_basics.py` | Introduces the `map()` function and demonstrates applying a function to iterable elements. |
-| `02_map_lambda.py` | Demonstrates combining `map()` with lambda functions for concise data transformations. |
+| `01_map_basics.py` | map() with named functions |
+| `02_map_lambda.py` | map() with lambda functions |
+| `03_map_with_strings.py` | String transformations using map() |
+| `04_map_with_multiple_iterables.py` | map() with multiple iterables |
+| `05_map_with_conditions.py` | Conditional expressions with map() |
+| `06_map_with_dictionaries.py` | Processing dictionaries using map() |
 
-## 🧠 Concepts Covered
+## Concepts Practiced
 
-- Python's built-in `map()` function
-- Iterables and iterators
-- Function arguments
-- Lambda functions
-- Data transformation
-- Converting map objects into lists
+- Understanding the `map()` function.
+- Applying functions to every item in an iterable.
+- Using named functions and lambda expressions.
+- Performing string transformations.
+- Converting strings into integers.
+- Passing multiple iterables to map().
+- Using conditional expressions inside map().
+- Extracting and updating dictionary values.
+- Transforming lists of dictionaries.
+- Converting map objects into lists using `list()`.
 
-## ▶️ How to Run
+## How to Run
 
-Make sure Python is installed on your system.
-
-Run individual programs from the repository root:
+Open the terminal inside this folder and run:
 
 ```bash
-python 07_Map/01_map_basics.py
-python 07_Map/02_map_lambda.py
-```
-
-## 🎯 Learning Objective
-
-The purpose of this collection is to understand how `map()` works and how it can be combined with regular and lambda functions to transform iterable data efficiently.
-
----
-
-**Part of the Python Intermediate Journey repository.**
+python 01_map_basics.py
